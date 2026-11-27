@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Arc Launcher</string>
+    <string name="notification_listener_label">Arc Launcher Notifications &amp; Media</string>
+    <string name="accessibility_service_label">Arc Launcher Gestures (Lock &amp; Recents)</string>
+    <string name="accessibility_service_description">Allows double-tap empty space to lock the screen and opens Recents on 3-button navigation. Arc Launcher never reads screen content or keystrokes.</string>
+</resources>
